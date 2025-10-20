@@ -1,0 +1,84 @@
+.nave-barre .navbar {
+  height: 10rem;
+}
+
+li {
+  list-style-type: none;
+}
+
+.image {
+  height: 80px;
+  width: 50px;
+}
+
+.image1 {
+  width: 100%;
+  height: 30rem;
+  border-radius: 10px;
+}
+
+.image2 {
+  width: 30rem;
+  border-radius: 10px;
+}
+
+.image-sejour {
+  text-align: center;
+}
+
+.image-sejours {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15rem;
+}
+
+.barre {
+  background-color: black;
+}
+
+.word {
+  background-color: ;
+  margin-left: 10px;
+}
+
+.slogan {
+  font-size: 20px;
+  background-color: rgb(158, 207, 212);
+  text-align: center;
+  width: 80rem;
+  margin: 2rem 8rem;
+  height: 30rem;
+  padding-top: 2rem;
+}
+
+.ville-populaire {
+  margin-left: 150px;
+  margin-top: 100px;
+}
+
+.billet {
+  margin: 4rem 5rem;
+}
+
+.sejour-hotel {
+  font-weight: bolder;
+  text-decoration: underline;
+  margin-top: 10px;
+}
+
+.galerie-card {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.plan {
+  height: 10rem;
+}
+
+.foot {
+  background-color: black;
+  color: white;
+  margin-top: 100px;
+}
